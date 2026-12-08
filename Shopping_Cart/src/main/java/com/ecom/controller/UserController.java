@@ -221,16 +221,19 @@ public class UserController {
 		boolean passwordMatch = passwordEncoder.matches(currentPassword, loggedInUserDetails.getPassword());
 
 		if (passwordMatch) {
-			String encodedPassword = passwordEncoder.encode(newPassword);
-			loggedInUserDetails.setPassword(encodedPassword);
+			if (newPassword.isEmpty() || newPassword.isBlank() || newPassword == null)
+				session.setAttribute("errorMssg", "Password cannot be empty !");
+			else {
+				String encodedPassword = passwordEncoder.encode(newPassword);
+				loggedInUserDetails.setPassword(encodedPassword);
 
-			UserDtls updatedUser = userServiceObj.updateUser(loggedInUserDetails);
-			if (ObjectUtils.isEmpty(updatedUser)) {
-				session.setAttribute("errorMssg", "Password not updated ! Something went wrong on Server.");
-			} else {
-				session.setAttribute("successMssg", "Password updated successfully.");
+				UserDtls updatedUser = userServiceObj.updateUser(loggedInUserDetails);
+				if (ObjectUtils.isEmpty(updatedUser)) {
+					session.setAttribute("errorMssg", "Password not updated ! Something went wrong on Server.");
+				} else {
+					session.setAttribute("successMssg", "Password updated successfully.");
+				}
 			}
-
 		} else {
 			session.setAttribute("errorMssg", "Current Password incorrect !");
 		}

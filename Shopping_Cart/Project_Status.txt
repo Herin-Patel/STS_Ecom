@@ -1,0 +1,8 @@
+JavaScript Validation to be done :-
+1. First complete on User-profile end.
+2. Then start with Admin-profile end.
+
+
+1. Check already-existing javascript validations created.
+2. Complete with user-profile updation javascript validation.
+3. Start with Admin-side all validation one-by-one.

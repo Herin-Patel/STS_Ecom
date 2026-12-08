@@ -45,9 +45,10 @@
 							</div>
 
 							<div class="col-md-6 offset-md-3 mt-4">
-								<table class="table table-hover table-borderless">
-									<tbody>
-										<form action="/user/update-profile" method="post" enctype="multipart/form-data">
+								<form action="/user/update-profile" method="post" enctype="multipart/form-data"
+									id="userProfile" novalidate>
+									<table class="table table-hover table-borderless">
+										<tbody>
 											<tr>
 												<th scope="row">Name</th>
 												<td>:</td>
@@ -132,9 +133,9 @@
 											</tr>
 
 
-										</form>
-									</tbody>
-								</table>
+										</tbody>
+									</table>
+								</form>
 							</div>
 
 						</div>
@@ -150,9 +151,10 @@
 
 
 								<div class="col-md-6 offset-md-3">
-									<table class="table table-hover table-borderless">
-										<tbody>
-											<form action="/user/change-password" method="post">
+									<form action="/user/change-password" method="post" id="userProfilePassword" novalidate>
+
+										<table class="table table-hover table-borderless">
+											<tbody>
 												<tr>
 													<th scope="row">Current Password</th>
 													<td>:</td>
@@ -166,7 +168,8 @@
 													<th scope="row">New Password</th>
 													<td>:</td>
 													<td>
-														<input type="password" name="newPassword" class="form-control">
+														<input type="password" name="newPassword" class="form-control"
+															id="newPass">
 													</td>
 												</tr>
 
@@ -187,9 +190,9 @@
 														</button>
 													</td>
 												</tr>
-											</form>
-										</tbody>
-									</table>
+											</tbody>
+										</table>
+									</form>
 								</div>
 
 							</div>

@@ -5,3 +5,9 @@ SHOW tables;
 SELECT * FROM USER_DTLS;
 
 SELECT * FROM CATEGORY;
+
+
+
+-- UPDATE USER_DTLS 
+-- SET EMAIL = 'herrypatel@gmail.com'
+-- WHERE ID = 5

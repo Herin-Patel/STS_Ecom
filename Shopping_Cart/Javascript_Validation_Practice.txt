@@ -1,0 +1,123 @@
+$(function() {
+	var $userRegistration = $("#userRegister");
+
+	$userRegister.validate({
+		
+		rules: {
+			name: {
+				required: true,
+				lettersonly: true
+			},
+			email: {
+				required: true,
+				space: true,
+				email: true
+			},
+			mobileNumber: {
+				required: true,
+				space: true,
+				numericOnly: true,
+				minLength: 10,
+				maxLength: 12
+			},
+			password: {
+				required true,
+				space: true
+			},
+			confirmPassword: {
+				required: true,
+				space: true,
+				equalTo: '#pass'
+			},
+			address: {
+				required: true,
+				all: true
+			},
+			city: {
+				required: true,
+				space: true
+			},
+			pincode: {
+				required: true,
+				space: true,
+				numericOnly: true
+			},
+			img: {
+				required: true
+			}
+		},
+		
+		messages: {
+			name: {
+				required: 'Name is required',
+				lettersonly: 'Invalid name !'
+			},
+			email: {
+				required: 'Email id is required',
+				space: 'Space is not allowed in mail-id',
+				email: 'Invalid email !'
+			},
+			mobileNumber: {s
+				required: 'Mobile number is required',
+				space: 'Space is not allowed in mobile number',
+				numericOnly: 'Invalid mobile number !',
+				minLength: 'Minimum digits are 10 numbers',
+				maxLength: 'Maximum digits are 12 numbers'
+			},
+			password: {
+				required 'Password is required',
+				space: 'Space is not allowed in password'
+			},
+			confirmPassword: {
+				required: 'Confirm password is required',
+				space: 'Space is not allowed in confirm password',
+				equalTo: 'Password mismatch !'
+			},
+			address: {
+				required: true,
+				all: true
+			},
+			city: {
+				required: true,
+				space: true
+			},
+			pincode: {
+				required: true,
+				space: true,
+				numericOnly: true
+			},
+			img: {
+				required: true
+			}
+		}
+
+	})
+}
+
+
+jQuery.validator.addMethod('lettersonly', 
+	function(value, element) {
+		return /^[^-\s][a-zA-Z_\s-]+$/.test(value);
+	}
+);
+
+
+jQuery.validator.addMethod('space',
+	function(value, element) {
+		return /^[^-\s]+$/.test(value);
+	}
+);
+
+
+jQuery.validator.addMethod('all', 
+	function(value, element) {
+		return /^[^-\s][a-zA-Z0-9_,.\s-]+$/.test(value);
+	}
+);
+
+
+jQuery.validator.addMethod('numericOnly',
+	function(value, element) {
+		return /^[0-9]+$/.test(value);
+	}
+);
