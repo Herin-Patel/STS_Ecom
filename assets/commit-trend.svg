@@ -27,252 +27,252 @@
     <rect
       class="bar"
       x="60"
-      y="60.0"
+      y="206.66666666666669"
       width="45"
-      height="220.0" />
+      height="73.33333333333333" />
 
     <text
       class="label"
       x="60"
-      y="305">
-      23
-    </text>
-
-    <text
-      class="label"
-      x="60"
-      y="50.0">
-      22
-    </text>
-    
-    <rect
-      class="bar"
-      x="123"
-      y="240.0"
-      width="45"
-      height="40.0" />
-
-    <text
-      class="label"
-      x="123"
       y="305">
       24
     </text>
 
     <text
       class="label"
-      x="123"
-      y="230.0">
+      x="60"
+      y="196.66666666666669">
       4
     </text>
     
     <rect
       class="bar"
-      x="186"
-      y="220.0"
+      x="123"
+      y="170.0"
       width="45"
-      height="59.99999999999999" />
+      height="110.0" />
 
     <text
       class="label"
-      x="186"
+      x="123"
       y="305">
       25
     </text>
 
     <text
       class="label"
-      x="186"
-      y="210.0">
+      x="123"
+      y="160.0">
       6
     </text>
     
     <rect
       class="bar"
-      x="249"
-      y="200.0"
+      x="186"
+      y="133.33333333333334"
       width="45"
-      height="80.0" />
+      height="146.66666666666666" />
 
     <text
       class="label"
-      x="249"
+      x="186"
       y="305">
       26
     </text>
 
     <text
       class="label"
-      x="249"
-      y="190.0">
+      x="186"
+      y="123.33333333333334">
       8
     </text>
     
     <rect
       class="bar"
-      x="312"
-      y="160.0"
+      x="249"
+      y="60.0"
       width="45"
-      height="119.99999999999999" />
+      height="220.0" />
 
     <text
       class="label"
-      x="312"
+      x="249"
       y="305">
       27
     </text>
 
     <text
       class="label"
-      x="312"
-      y="150.0">
+      x="249"
+      y="50.0">
       12
     </text>
     
     <rect
       class="bar"
-      x="375"
-      y="190.0"
+      x="312"
+      y="115.0"
       width="45"
-      height="90.0" />
+      height="165.0" />
 
     <text
       class="label"
-      x="375"
+      x="312"
       y="305">
       29
     </text>
 
     <text
       class="label"
-      x="375"
-      y="180.0">
+      x="312"
+      y="105.0">
       9
     </text>
     
     <rect
       class="bar"
-      x="438"
-      y="260.0"
+      x="375"
+      y="243.33333333333334"
       width="45"
-      height="20.0" />
+      height="36.666666666666664" />
 
     <text
       class="label"
-      x="438"
+      x="375"
       y="305">
       30
     </text>
 
     <text
       class="label"
-      x="438"
-      y="250.0">
+      x="375"
+      y="233.33333333333334">
       2
     </text>
     
     <rect
       class="bar"
-      x="501"
-      y="260.0"
+      x="438"
+      y="243.33333333333334"
       width="45"
-      height="20.0" />
+      height="36.666666666666664" />
 
     <text
       class="label"
-      x="501"
+      x="438"
       y="305">
       32
     </text>
 
     <text
       class="label"
-      x="501"
-      y="250.0">
+      x="438"
+      y="233.33333333333334">
       2
     </text>
     
     <rect
       class="bar"
-      x="564"
-      y="260.0"
+      x="501"
+      y="243.33333333333334"
       width="45"
-      height="20.0" />
+      height="36.666666666666664" />
 
     <text
       class="label"
-      x="564"
+      x="501"
       y="305">
       33
     </text>
 
     <text
       class="label"
-      x="564"
-      y="250.0">
+      x="501"
+      y="233.33333333333334">
       2
     </text>
     
     <rect
       class="bar"
-      x="627"
-      y="240.0"
+      x="564"
+      y="206.66666666666669"
       width="45"
-      height="40.0" />
+      height="73.33333333333333" />
 
     <text
       class="label"
-      x="627"
+      x="564"
       y="305">
       34
     </text>
 
     <text
       class="label"
-      x="627"
-      y="230.0">
+      x="564"
+      y="196.66666666666669">
       4
     </text>
     
     <rect
       class="bar"
-      x="690"
-      y="220.0"
+      x="627"
+      y="170.0"
       width="45"
-      height="59.99999999999999" />
+      height="110.0" />
 
     <text
       class="label"
-      x="690"
+      x="627"
       y="305">
       36
     </text>
 
     <text
       class="label"
-      x="690"
-      y="210.0">
+      x="627"
+      y="160.0">
       6
     </text>
     
     <rect
       class="bar"
-      x="753"
-      y="190.0"
+      x="690"
+      y="96.66666666666666"
       width="45"
-      height="90.0" />
+      height="183.33333333333334" />
 
     <text
       class="label"
-      x="753"
+      x="690"
       y="305">
       37
     </text>
 
     <text
       class="label"
+      x="690"
+      y="86.66666666666666">
+      10
+    </text>
+    
+    <rect
+      class="bar"
       x="753"
-      y="180.0">
-      9
+      y="243.33333333333334"
+      width="45"
+      height="36.666666666666664" />
+
+    <text
+      class="label"
+      x="753"
+      y="305">
+      50
+    </text>
+
+    <text
+      class="label"
+      x="753"
+      y="233.33333333333334">
+      2
     </text>
     </svg>
