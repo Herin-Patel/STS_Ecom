@@ -116,10 +116,16 @@ public class UserController {
 	}
 
 	@GetMapping("/orders")
-	public String orderPage(Principal p, Model pageModel) {
+	public String orderPage(Principal p, Model pageModel, HttpSession session) {
 		UserDtls user = commonUtilObj.getLoggedInUserDetails(p);
 
 		List<Cart> carts = cartServiceObj.getCartsByUser(user.getId());
+		
+		if (carts.isEmpty()) {
+			session.setAttribute("errorMssg", "No products are present in your cart.");
+			return "redirect:/user/cart";
+		}
+		
 		pageModel.addAttribute("carts", carts);
 
 		if (carts.size() > 0) {

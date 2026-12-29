@@ -4,8 +4,9 @@ E-Commerce Project
 Bugs found :- 
 
 
-Date : 06/09/2026
-Day : Sunday
+Date 	: 06/09/2026
+Day 	: Sunday
+Status 	: Pending
 
 There is a feature of 'Active' and 'Inactive' categories that can be changed by Admin user. While viewing products on the site, need to display only 'Active' categories on the left-side of the 'Categories' panel. Currently, it is displaying all the categories, irrespective of whether it is active or inactive. Need to work on that.
 
@@ -13,8 +14,9 @@ There is a feature of 'Active' and 'Inactive' categories that can be changed by 
 
 
 
-Date : 08/09/2026
-Day : Tuesday
+Date 	: 08/09/2026
+Day 	: Tuesday
+Status 	: Pending
 
 While viewing products, if we want to view products of a particular category then on clicking 'Next' or on '2' button, it redirects to 2nd page of 'All Products' category and not for the respective category. This needs to be updated in redirecting page address based on category selected. Error occurred while trying to resolve on my own, needs to be done in ChatGPT.
 E.g.: 
@@ -25,8 +27,9 @@ Second-page -> http://localhost:8080/products?pageNumber=1&category=Laptops
 
 
 
-Date : 13/09/2026
-Day : Sunday
+Date 	: 13/09/2026
+Day 	: Sunday
+Status 	: Pending
 
 Tried to add javascript validation. When a user tries to register for the first time, then it works fine. However, when the next user tries to register with only half of the information as filled by the first register, then also it gets successfully registered without even performing the javascript validation. Need to clear the cycle before loading the register page for the next user. Check can be performed by seeing the details in database.
 
@@ -34,19 +37,21 @@ Tried to add javascript validation. When a user tries to register for the first 
 
 
 
-Date : 5/12/2026
-Day : Saturday
+Date 	: 5/12/2026
+Day 	: Saturday 
+Status 	: Patch fixed - 8/12/2026
 
 1. When a user tries to update their own profile, if we remove Full name and mobile number, then also the data gets updated. Need to create validation - If any of the data is modifiable, then it should not be empty and need to keep checks for each respective fields.
 
-2. User-Profile's 'Update Password' section was also missing javascript validation. Added the javascript validation and also put a check for empty string in new password.
+2. User-Profile's 'Update Password' section was also missing javascript validation. Added the javascript validation and also put a check for empty string in new password. Added validation on both front-end as well as back-end. In front-end, added a check in JavaScript validation for empty password. On back-end side, added a check in controller where it checks for empty password.
 
 
 
 
 
-Date : 6/12/2026
-Day : Monday
+Date 	: 6/12/2026
+Day 	: Monday
+Status 	: In-progress - 8/12/2026
 
 1. When a new user registers and logs-in, then it shows that cart is empty. When the user clicks on the cart, then displays grid for cart and if the user clicks on 'Proceed to Payment' button, then it re-directs to 'Orders' page. This should not happen when the cart is empty, instead it should display a session-message that 'Cart is empty !'.
 
